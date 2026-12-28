@@ -1,47 +1,7 @@
 {
-    "Mon": [
-        "AI",
-        "U",
-        "O.EL",
-        "~",
-        "SMR",
-        "SMR",
-        "SMR"
-    ],
-    "Tue": [
-        "LAB",
-        "LAB",
-        "LAB",
-        "~",
-        "ISE",
-        "ELEC",
-        "O.EL"
-    ],
-    "Wed": [
-        "ELEC",
-        "U",
-        "O.EL",
-        "~",
-        "AI",
-        "RMH",
-        "RMH"
-    ],
-    "Thu": [
-        "AI",
-        "PROJ",
-        "PROJ",
-        "~",
-        "U",
-        "ISE",
-        "U"
-    ],
-    "Fri": [
-        "LAB",
-        "LAB",
-        "LAB",
-        "~",
-        "ISE",
-        "ELEC",
-        "U"
-    ]
+    "Mon": ["SC", "BCT", "SC", "~", "MC", "PROJ", "PROJ"],
+    "Tue": ["BCT", "DC", "SC", "~", "CCV", "PROJ", "PROJ"],
+    "Wed": ["MC", "DC", "MC", "~", "BCT", "DC", "U"],
+    "Thu": ["PROJ", "PROJ", "PROJ", "~", "PROJ", "PROJ", "PROJ"],
+    "Fri": ["PROJ", "PROJ", "PROJ", "~", "PROJ", "PROJ", "PROJ"]
 }
